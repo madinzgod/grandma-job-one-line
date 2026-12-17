@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Grandma, I'm a cloud engineer: I rent invisible cupboards in the sky "
-    "where companies keep photos, then panic when someone loses the key."
+    "Grandma, I'm a data analyst: I read a million shopping receipts to "
+    "prove you'll buy milk on Fridays, then act surprised."
 )
 
 words = LINE.split()
