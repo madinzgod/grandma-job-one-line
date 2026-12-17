@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Grandma, I'm a data analyst: I read a million shopping receipts to "
-    "prove you'll buy milk on Fridays, then act surprised."
+    "Grandma, I'm in cybersecurity: I guard the company's diary from "
+    "burglars who knock politely, smile, and ask for the password."
 )
 
 words = LINE.split()
