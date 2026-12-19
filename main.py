@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Grandma, I make phone buttons so clear you can pay bills "
-    "without glasses, a prayer, or summoning a grandchild."
+    "Grandma, I make apps so simple you can pay, call, and show off "
+    "photos yourself — no glasses, no grandchild on speed dial."
 )
 
 words = LINE.split()
