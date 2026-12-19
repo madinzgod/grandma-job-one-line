@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Grandma, I train AI: I raised a metal parrot on every book ever "
-    "written, and now I just stop it swearing at customers."
+    "Grandma, I make phone buttons so clear you can pay bills "
+    "without glasses, a prayer, or summoning a grandchild."
 )
 
 words = LINE.split()
